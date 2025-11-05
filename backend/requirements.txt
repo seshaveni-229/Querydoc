@@ -1,0 +1,11 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+python-multipart==0.0.6
+PyPDF2==3.0.1
+python-docx==0.8.11
+# Optional / recommended for real RAG pipeline
+langchain>=0.0.300
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+chromadb>=0.3.32
+google-ai==1.0.0; extra == 'gemini'
